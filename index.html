@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Kyrgyzstan - Heavenly Mountains</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-blue-50 via-white to-emerald-50">
+    <!-- Navigation -->
+    <nav class="navbar fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-white/50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex items-center space-x-3">
+                    <i class="fas fa-mountain text-3xl text-emerald-600"></i>
+                    <span class="text-2xl font-bold gradient-text">Kyrgyzstan</span>
+                </a>
+                <div class="hidden lg:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-emerald-600 font-medium py-2 transition-all">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-emerald-600 font-medium py-2 transition-all">About</a>
+                    <a href="attractions.html" class="text-gray-700 hover:text-emerald-600 font-medium py-2 transition-all">Attractions</a>
+                    <a href="culture.html" class="text-gray-700 hover:text-emerald-600 font-medium py-2 transition-all">Culture</a>
+                </div>
+                <button data-mobile-toggle class="lg:hidden p-2">
+                    <i class="fas fa-bars text-2xl text-emerald-600"></i>
+                </button>
+            </div>
+        </div>
+        <div data-mobile-nav class="mobile-menu lg:hidden bg-white shadow-2xl border-t border-gray-200">
+            <div class="px-4 py-6 space-y-4">
+                <a href="index.html" class="block text-gray-700 hover:text-emerald-600 font-medium py-2">Home</a>
+                <a href="about.html" class="block text-gray-700 hover:text-emerald-600 font-medium py-2">About</a>
+                <a href="attractions.html" class="block text-gray-700 hover:text-emerald-600 font-medium py-2">Attractions</a>
+                <a href="culture.html" class="block text-gray-700 hover:text-emerald-600 font-medium py-2">Culture</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="relative pt-32 pb-24 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-emerald-600/90 via-teal-600/90 to-blue-600/90"></div>
+        <div class="container mx-auto px-4 text-center text-white relative z-10">
+            <div class="fade-in">
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight">
+                    Discover
+                    <span class="block gradient-text bg-white/20 px-4 py-2 rounded-2xl mt-4 mx-auto max-w-md">Kyrgyzstan</span>
+                </h1>
+                <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-12 opacity-90">Land of Heavenly Mountains</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-md mx-auto">
+                    <a href="attractions.html" class="bg-white text-emerald-600 px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-emerald-50 transition-all duration-300 shadow-2xl hover:shadow-3xl transform hover:-translate-y-1">Top Attractions</a>
+                    <a href="about.html" class="border-2 border-white text-white px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-white hover:text-emerald-600 transition-all duration-300">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white to-transparent"></div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div class="fade-in">
+                    <div class="text-4xl font-bold gradient-text mb-4" data-target="7439">7,439m+</div>
+                    <div class="text-gray-600 text-lg">Highest Peak</div>
+                </div>
+                <div class="fade-in">
+                    <div class="text-4xl font-bold gradient-text mb-4" data-target="182">182km</div>
+                    <div class="text-gray-600 text-lg">Issyk-Kul Length</div>
+                </div>
+                <div class="fade-in">
+                    <div class="text-4xl font-bold gradient-text mb-4" data-target="94">94%</div>
+                    <div class="text-gray-600 text-lg">Mountainous</div>
+                </div>
+                <div class="fade-in">
+                    <div class="text-4xl font-bold gradient-text mb-4" data-target="4">4</div>
+                    <div class="text-gray-600 text-lg">UNESCO Sites</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="py-24 bg-gradient-to-br from-slate-50 to-emerald-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-20 gradient-text">Explore Kyrgyzstan</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <a href="about.html" class="group card-hover">
+                    <div class="bg-gradient-to-br from-emerald-500 to-teal-500 h-64 rounded-3xl p-8 text-white flex flex-col justify-between shadow-2xl">
+                        <i class="fas fa-mountain text-4xl"></i>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Geography</h3>
+                            <p>94% mountains, Issyk-Kul Lake</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="attractions.html" class="group card-hover">
+                    <div class="bg-gradient-to-br from-blue-500 to-indigo-500 h-64 rounded-3xl p-8 text-white flex flex-col justify-between shadow-2xl">
+                        <i class="fas fa-star text-4xl"></i>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Top Attractions</h3>
+                            <p>5 must-visit destinations</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="culture.html" class="group card-hover">
+                    <div class="bg-gradient-to-br from-orange-500 to-red-500 h-64 rounded-3xl p-8 text-white flex flex-col justify-between shadow-2xl">
+                        <i class="fas fa-utensils text-4xl"></i>
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Culture & Food</h3>
+                            <p>Nomad traditions & cuisine</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-900 to-gray-800 text-white py-12 mt-24">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg opacity-90">&copy; 2024 Discover Kyrgyzstan. All rights reserved.</p>
+            <p class="mt-2 text-sm opacity-75">Made with ❤️ for the Land of Heavenly Mountains</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
